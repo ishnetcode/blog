@@ -296,5 +296,5 @@ Day 1 leftovers before FastAPI: VS Code and `ruff` setup, `pytest`, list compreh
 
 Code for this post, in both languages:
 
-- Python: [quote_request.py](https://github.com/ishnetcode/fde-practice/blob/main/quote_request.py)
-- C#: [QuoteRequestDto.cs](https://github.com/ishnetcode/fde-practice/blob/main/csharp/QuoteRequestDto.cs)
+- Python: [quote_request.py](https://github.com/ishnetcode/fde-practice/blob/day-4/quote_request.py)
+- C#: [QuoteRequestDto.cs](https://github.com/ishnetcode/fde-practice/blob/day-4/csharp/QuoteRequestDto.cs)

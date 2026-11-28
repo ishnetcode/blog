@@ -296,7 +296,7 @@ Day 4: `asyncio` and `httpx` in more depth, and testing this API with `pytest`, 
 
 Code for this post:
 
-- [api.py](https://github.com/ishnetcode/fde-practice/blob/main/api.py)
-- [quote_store.py](https://github.com/ishnetcode/fde-practice/blob/main/quote_store.py)
-- [quote_response.py](https://github.com/ishnetcode/fde-practice/blob/main/quote_response.py)
-- [timing_test.py](https://github.com/ishnetcode/fde-practice/blob/main/timing_test.py)
+- [api.py](https://github.com/ishnetcode/fde-practice/blob/day-4/api.py)
+- [quote_store.py](https://github.com/ishnetcode/fde-practice/blob/day-4/quote_store.py)
+- [quote_response.py](https://github.com/ishnetcode/fde-practice/blob/day-4/quote_response.py)
+- [timing_test.py](https://github.com/ishnetcode/fde-practice/blob/day-4/timing_test.py)
